@@ -2,11 +2,18 @@
 > **"Trusted care. Closer to you."**  
 > A production-quality, conversion-focused Indian multi-specialty healthcare clinic web platform engineered with **React 19, Vite, Tailwind CSS v4, Node.js, Express, and MongoDB**.
 
+[![Live Production on Vercel](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://client-wheat-seven-38.vercel.app)
 [![GitHub Repository](https://img.shields.io/badge/GitHub-CARE--CLINIC-181717?style=for-the-badge&logo=github)](https://github.com/Amitrajput111/CARE-CLINIC)
-[![Vercel Deployment](https://img.shields.io/badge/Deploy-Vercel-000000?style=for-the-badge&logo=vercel)](https://vercel.com)
 [![React 19](https://img.shields.io/badge/React-19.x-61DAFB?style=for-the-badge&logo=react)](https://react.dev)
 [![Node.js](https://img.shields.io/badge/Node.js-22.x-339933?style=for-the-badge&logo=node.js)](https://nodejs.org)
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com)
+
+---
+
+## 🌐 Live Production Links
+
+- 🚀 **Live Production Website (Vercel)**: **[https://client-wheat-seven-38.vercel.app](https://client-wheat-seven-38.vercel.app)**
+- 🐙 **Official GitHub Repository**: **[https://github.com/Amitrajput111/CARE-CLINIC](https://github.com/Amitrajput111/CARE-CLINIC)**
 
 ---
 
@@ -67,18 +74,17 @@ CARE CLINIC/
 
 ## 🧭 Complete Page Breakdown
 
-| Page | Route | Description |
+| Page | Live Link | Description |
 | :--- | :--- | :--- |
-| **🏠 Homepage** | `/` | 13-section clinic landing page, hero quick-booking, trust metrics, department cards, faculty showcase, patient reviews & FAQ |
-| **🔬 What We Provide** | `/services` | Health checkup packages (Executive Full Body, Cardiac Wellness, Well Woman, Diabetic Care) |
-| **📋 Package Details** | `/services/:slug` | Inclusions, fasting/test preparations, pricing, and 1-click booking CTA |
-| **👨‍⚕️ Doctors Directory** | `/doctors` | Specialty filter, doctor bios, credentials, and weekly OPD consultation schedules |
-| **📅 Book Appointment** | `/book-appointment` | 5-step frictionless booking wizard with live slot conflict detection & printable voucher |
-| **🔍 Track Appointment** | `/track-appointment` | Lookup booking status using Reference Code (`CC-2026-881901`) |
-| **🏢 About Us** | `/about` | Clinic philosophy, clinical standards, and Indiranagar campus details |
-| **📞 Contact & Emergency** | `/contact` | 24/7 Helplines, WhatsApp chat link, Google Maps, and online inquiry form |
-| **🔐 Sign In / Register** | `/login` & `/register` | Patient registration & staff sign-in with **1-Click Demo Credentials** |
-| **🛡️ Admin Operations Portal** | `/admin` | Real-time OPD metrics, appointment lifecycle manager, doctor directory & inbox |
+| **🏠 Homepage** | [Home](https://client-wheat-seven-38.vercel.app/) | 13-section clinic landing page, hero quick-booking, trust metrics, department cards, faculty showcase, patient reviews & FAQ |
+| **🔬 What We Provide** | [Services](https://client-wheat-seven-38.vercel.app/services) | Health checkup packages (Executive Full Body, Cardiac Wellness, Well Woman, Diabetic Care) |
+| **👨‍⚕️ Doctors Directory** | [Doctors](https://client-wheat-seven-38.vercel.app/doctors) | Specialty filter, doctor bios, credentials, and weekly OPD consultation schedules |
+| **📅 Book Appointment** | [Book](https://client-wheat-seven-38.vercel.app/book-appointment) | 5-step frictionless booking wizard with live slot conflict detection & printable voucher |
+| **🔍 Track Appointment** | [Tracker](https://client-wheat-seven-38.vercel.app/track-appointment) | Lookup booking status using Reference Code (`CC-2026-881901`) |
+| **🏢 About Us** | [About](https://client-wheat-seven-38.vercel.app/about) | Clinic philosophy, clinical standards, and Indiranagar campus details |
+| **📞 Contact & Emergency** | [Contact](https://client-wheat-seven-38.vercel.app/contact) | 24/7 Helplines, WhatsApp chat link, Google Maps, and online inquiry form |
+| **🔐 Sign In / Register** | [Login](https://client-wheat-seven-38.vercel.app/login) | Patient registration & staff sign-in with **1-Click Demo Credentials** |
+| **🛡️ Admin Operations Portal** | [Admin](https://client-wheat-seven-38.vercel.app/admin) | Real-time OPD metrics, appointment lifecycle manager, doctor directory & inbox |
 
 ---
 
@@ -155,19 +161,7 @@ cd client
 npm run dev
 ```
 
-*Frontend will run at `http://localhost:5180/` and Backend at `http://localhost:5000/api`.*
-
----
-
-## 🌐 Deploy to Vercel (Step-by-Step)
-
-### Option A: Via Vercel Dashboard (Recommended)
-1. Go to [vercel.com/new](https://vercel.com/new) and import `https://github.com/Amitrajput111/CARE-CLINIC`.
-2. Set **Root Directory** to `client` (or use root with included `vercel.json`).
-3. Set **Framework Preset** to `Vite`.
-4. Add Environment Variable:
-   - `VITE_API_URL`: Your deployed backend API URL (e.g. `https://care-clinic-api.onrender.com/api` or `http://localhost:5000/api`).
-5. Click **Deploy**.
+*Frontend runs at `http://localhost:5180/` and Backend at `http://localhost:5000/api`.*
 
 ---
 
