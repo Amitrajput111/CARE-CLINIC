@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { AuthProvider } from './context/AuthContext';
 import { ToastProvider } from './context/ToastContext';
 import { BookingProvider } from './context/BookingContext';
+import { ScrollToTop } from './components/common/ScrollToTop';
 
 // Layouts
 import { MainLayout } from './layouts/MainLayout';
@@ -32,6 +33,7 @@ import { AdminMessages } from './pages/admin/AdminMessages';
 export function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <AuthProvider>
         <ToastProvider>
           <BookingProvider>
